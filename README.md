@@ -59,7 +59,7 @@ I'm a Computer Science graduate with experience in software development, backend
 ### 🌐 Connect With Me
 
 - **Portfolio:** https://document-studio-gollavillinagin.replit.app
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:** www.linkedin.com/in/gollavilli-nagini-072372389
 - **GitHub:** https://github.com/Nagini-gollavilli
 
 ---
